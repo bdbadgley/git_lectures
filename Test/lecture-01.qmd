@@ -1,0 +1,134 @@
+---
+title: "Introduction to Archaeology"
+author: "Your Name"
+date: "2025-09-01"
+format:
+  revealjs:
+    theme: default
+    slide-number: true
+    show-slide-number: all
+    embed-resources: true
+    output-file: lecture-01-slides.html
+  docx:
+    output-file: lecture-01-notes.docx
+---
+
+## What is Cognitive Psychology?
+
+Content goes here.
+
+---
+
+## History of the Field
+
+More content here.
+
+---
+
+## Key Concepts
+
+Cognitive psychology studies mental processes including:
+
+- Perception
+- Memory
+- Attention
+- Language
+- Problem solving
+
+These processes are often studied using **reaction time** experiments.
+
+---
+
+## The Information Processing Model
+
+![*Source link*](images/image1.png){fig-cap="A birds-eye view map of a 5 by 5 meter archaeological excavation grid, showing square units labeled A1 through E5."}
+
+---
+
+## More images
+
+![*doi: klsdf9890*](images/bananas.jpg){width=60% fig-alt="Some other alt text about bananas."}
+
+---
+
+## Comparing Models
+
+:::: {.columns}
+
+::: {.column width="50%"}
+**Atkinson-Shiffrin Model**
+
+- Sensory memory
+- Short-term memory
+- Long-term memory
+:::
+
+::: {.column width="50%"}
+**Baddeley's Working Memory**
+
+- Phonological loop
+- Visuospatial sketchpad
+- Central executive
+:::
+
+::::
+
+---
+
+## Code Blocks
+
+```python
+# Example: simple reaction time simulation
+import random
+rt = random.gauss(250, 50)  # mean 250ms, SD 50ms
+```
+
+---
+
+## Callout Blocks
+
+::: {.callout-note}
+**Definition:** Working memory refers to the system that temporarily holds and manipulates information.
+:::
+
+::: {.callout-important}
+This will be on the exam.
+:::
+
+---
+
+## Incremental bullets
+
+::: {.incremental}
+- Point appears one at a time  
+- Useful for teaching  
+:::
+
+---
+
+## Notes (not shown on slide)
+
+This doesn't seem to work...
+
+??? speaker-notes
+
+    Emphasize how hydrology interacts with microbial processes.
+
+---
+
+# Simple table
+
+| Process | Oxygen? |
+|--------|--------|
+| Nitrification | Yes |
+| Denitrification | No |
+
+---
+
+## End slide
+
+Questions?
+
+
+
+
